@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "porsche-911",
+    "brand": "Porsche",
+    "model": "911",
+    "category": "coating",
+    "services": ["汽車鍍膜", "汽車貼膜"],
+    "store": "dayou",
+    "summary": "Porsche 911 鍍膜與貼膜施工，完工後棚內拍攝驗收。",
+    "photos": [
+      { "src": "/image/work_911_1.jpg", "alt": "Porsche 911 鍍膜完工" },
+      { "src": "/image/work_911_2.jpg", "alt": "Porsche 911 施工洗車" }
+    ]
+  },
+  {
+    "slug": "audi-rs4",
+    "brand": "Audi",
+    "model": "RS4",
+    "category": "coating",
+    "services": ["汽車鍍膜", "鍍膜維護"],
+    "store": "dayou",
+    "summary": "Audi RS4 全車鍍膜與鍍膜維護，技師手工細節擦拭。",
+    "photos": [
+      { "src": "/image/work_rs4_1.jpg", "alt": "Audi RS4 鍍膜施工" },
+      { "src": "/image/work_rs4_2.jpg", "alt": "Audi RS4 鍍膜維護" }
+    ]
+  },
+  {
+    "slug": "bmw-m4",
+    "brand": "BMW",
+    "model": "M4",
+    "category": "coating",
+    "services": ["汽車鍍膜", "汽車貼膜"],
+    "store": "dayou",
+    "summary": "BMW M4 鍍膜施工與貼膜服務。",
+    "photos": [
+      { "src": "/image/work_m4_1.jpg", "alt": "BMW M4 鍍膜完工" },
+      { "src": "/image/work_m4_2.jpg", "alt": "BMW M4 施工中" }
+    ]
+  },
+  {
+    "slug": "audi-r8",
+    "brand": "Audi",
+    "model": "R8",
+    "category": "coating",
+    "services": ["汽車鍍膜", "汽車貼膜"],
+    "store": "dayou",
+    "summary": "Audi R8 鍍膜與貼膜施工，內外裝一併整理。",
+    "photos": [
+      { "src": "/image/work_r8_2.jpg", "alt": "Audi R8 鍍膜完工" },
+      { "src": "/image/work_r8_1.jpg", "alt": "Audi R8 內裝整理" }
+    ]
+  },
+  {
+    "slug": "porsche-718",
+    "brand": "Porsche",
+    "model": "718",
+    "category": "coating",
+    "services": ["汽車鍍膜"],
+    "store": "dayou",
+    "summary": "Porsche 718 鍍膜施工。",
+    "photos": [{ "src": "/image/work_718.JPG", "alt": "Porsche 718 鍍膜施工" }]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "/": {
+    "title": "SpotLight 汽車鍍膜｜桃園汽車鍍膜・貼膜・汽車美容",
+    "description": "SpotLight 成立於 2015 年，精緻平價的汽車鍍膜、貼膜專門店。鍍膜方案 $8,888 起，提供漆面維護、車內清潔、漆面修復，桃園大有店 LINE 預約。",
+    "breadcrumb": null
+  },
+  "/detailing": {
+    "title": "汽車美容｜漆面維護、車內清潔、漆面修復｜SpotLight 桃園",
+    "description": "SpotLight 汽車美容：漆面維護保養 $800 起、車內深層清潔 $1,000 起、鏡面拋光與細紋修復，依轎車、休旅車、商務車分級透明計價。",
+    "breadcrumb": "汽車美容"
+  },
+  "/soundproofing": {
+    "title": "汽車隔音｜SpotLight 汽車鍍膜",
+    "description": "SpotLight 汽車隔音服務，方案內容整理中，歡迎 LINE 詢問。",
+    "breadcrumb": "汽車隔音",
+    "noindex": true
+  },
+  "/coating": {
+    "title": "汽車鍍膜｜一年 $8,888 起，含拋光除紋｜SpotLight 桃園",
+    "description": "SpotLight 汽車鍍膜三方案：經典一年期 $8,888、旗艦兩年期 $12,888、典藏三年期 $16,888，全方案含精緻拋光除紋，六大步驟 38 項細節施工。",
+    "breadcrumb": "汽車鍍膜"
+  },
+  "/works": {
+    "title": "施工案例｜SpotLight 汽車鍍膜",
+    "description": "SpotLight 汽車鍍膜、貼膜施工案例：Porsche 911、718、Audi RS4、R8、BMW M4 完工實拍。",
+    "breadcrumb": "施工案例"
+  },
+  "/pricing": {
+    "title": "價目表｜汽車鍍膜、美容、內裝清潔價格｜SpotLight",
+    "description": "SpotLight 完整價目表：鍍膜方案、漆面維護保養、車內清潔、漆面修復與加值服務，依車型分級公開計價。",
+    "breadcrumb": "價目表"
+  },
+  "/knowledge": {
+    "title": "保養知識｜SpotLight 汽車鍍膜",
+    "description": "鍍膜車洗車流程、鍍膜與貼膜後注意事項、太陽紋成因與修復，SpotLight 整理的愛車保養知識。",
+    "breadcrumb": "保養知識"
+  },
+  "/faq": {
+    "title": "常見問題｜SpotLight 汽車鍍膜",
+    "description": "SpotLight 常見問題：預約方式、鍍膜方案與價格、鍍膜後洗車與回廠保養、保固範圍、漆面修復工時。",
+    "breadcrumb": "常見問題"
+  },
+  "/stores": {
+    "title": "門市資訊｜SpotLight 桃園大有店｜桃園區大有路662號",
+    "description": "SpotLight 桃園大有店：桃園市桃園區大有路662號，電話 03-3160000，LINE @433acxlz 預約，Google 地圖導航。",
+    "breadcrumb": "門市資訊"
+  },
+  "/about": {
+    "title": "關於我們｜SpotLight 汽車鍍膜",
+    "description": "SpotLight 汽車鍍膜成立於 2015 年，以 30 多年塗裝專業背景投入汽車美容，累積 30,000 台以上施工經驗。",
+    "breadcrumb": "關於我們"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "dayou",
+    "name": "桃園大有店",
+    "legalName": "Spotlight（彪伸汽車美容）",
+    "phone": "03-3160000",
+    "lineId": "@433acxlz",
+    "address": {
+      "region": "桃園市",
+      "locality": "桃園區",
+      "street": "大有路662號"
+    },
+    "mapUrl": "https://maps.app.goo.gl/nHDANd4R1dkppqdXA",
+    "services": ["汽車鍍膜", "汽車貼膜", "汽車美容", "內裝清潔"],
+    "openingHours": [],
+    "photos": [
+      { "src": "/image/home_3.jpg", "alt": "SpotLight 桃園大有店施工區" },
+      { "src": "/image/work_r8_2.jpg", "alt": "SpotLight 桃園大有店店內" }
+    ],
+    "guide": [],
+    "reviews": []
+  }
+]
