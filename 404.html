@@ -1,34 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-TW">
   <head>
-    <meta charset="utf-8">
-    <title>Redirecting…</title>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>SpotLight 汽車鍍膜</title>
     <script>
-      // Based on spa-github-pages (https://github.com/rafgraph/spa-github-pages)
-      (function(l) {
-        if (l.search) {
-          var q = {};
-          l.search.slice(1).split('&').forEach(function(v) {
-            var a = v.split('=');
-            q[a[0]] = a.slice(1).join('=');
-          });
-          if (q.p !== undefined) {
-            var path = q.p.replace(/~and~/g, '&');
-            var redirectUrl = l.protocol + '//' + l.host + path + (q.q ? ('?' + q.q) : '') + l.hash;
-            l.replace(redirectUrl);
-          }
-        }
-        var pathName = l.pathname;
-        l.replace(
-          l.protocol + '//' + l.host + '/index.html?p=' +
-          pathName.replace(/\//g, '/') +
-          (l.search ? ('&q=' + l.search.slice(1).replace(/&/g, '~and~')) : '') +
-          l.hash
-        );
-      })(window.location);
+      // GitHub Pages SPA 轉址（spa-github-pages，MIT）
+      // 找不到的路徑轉成 /?/<path>，再由 index.html 的腳本還原網址交給 React Router。
+      // 已在 build 時產生靜態 HTML 的頁面不會走到這裡。
+      var pathSegmentsToKeep = 0;
+      var l = window.location;
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+        l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash
+      );
     </script>
   </head>
   <body></body>
 </html>
-
-
