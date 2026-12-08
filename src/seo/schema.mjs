@@ -32,7 +32,7 @@ export const organizationLd = (site) => ({
   url: absoluteUrl(site, '/'),
   logo: `${site.url}${site.logo}`,
   foundingDate: String(site.foundingYear),
-  sameAs: [site.facebook, site.instagram].filter(Boolean),
+  sameAs: [site.instagram].filter(Boolean),
 });
 
 export const storeLd = (site, store) => {

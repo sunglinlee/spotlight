@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { mainStore, site, stores } from '../data';
 import { fullAddress, lineUrl } from '../seo/schema.mjs';
-import { FacebookIcon, InstagramIcon, LineIcon } from './ui';
+import { InstagramIcon, LineIcon } from './ui';
 
 const Footer = () => (
   <footer className="site-footer">
@@ -18,9 +18,6 @@ const Footer = () => (
           </a>
           <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <InstagramIcon />
-          </a>
-          <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <FacebookIcon />
           </a>
         </div>
       </div>

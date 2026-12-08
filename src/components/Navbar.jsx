@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { asset, site } from '../data';
-import { FacebookIcon, InstagramIcon, LineCta } from './ui';
+import { InstagramIcon, LineCta } from './ui';
 
 export const NAV = [
   {
@@ -101,9 +101,6 @@ const Navbar = () => {
         <div className="site-header__social">
           <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <InstagramIcon />
-          </a>
-          <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <FacebookIcon />
           </a>
         </div>
 
