@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { asset } from '../data';
+import { photo } from '../data';
 import { LineCta } from './ui';
 
 const INTERVAL = 6000;
@@ -54,7 +54,7 @@ const HeroCarousel = ({ slides }) => {
             aria-label={`${i + 1} / ${count}`}
             aria-hidden={i !== index}
           >
-            <img className="hero-slide__bg" src={asset(slide.image)} alt="" loading={i === 0 ? 'eager' : 'lazy'} />
+            <img className="hero-slide__bg" src={photo(slide.image)} alt="" loading={i === 0 ? 'eager' : 'lazy'} />
             <div className="container hero-slide__inner">
               <span className="eyebrow">{slide.eyebrow}</span>
               <Heading className="hero-slide__title">{slide.title}</Heading>

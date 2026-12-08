@@ -20,7 +20,9 @@ const Seo = ({ path }) => {
       <meta property="og:type" content="website" />
       <meta property="og:url" content={meta.canonical} />
       <meta property="og:locale" content="zh_TW" />
+      <meta property="og:site_name" content="SpotLight 汽車鍍膜" />
       {meta.image && <meta property="og:image" content={meta.image} />}
+      <meta name="twitter:card" content={meta.image ? 'summary_large_image' : 'summary'} />
       {meta.jsonLd.map((ld, i) => (
         <script key={i} type="application/ld+json">
           {JSON.stringify(ld)}

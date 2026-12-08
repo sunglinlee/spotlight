@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import Seo from '../components/Seo';
 import { ArrowIcon, CtaBand } from '../components/ui';
-import { articles, asset, pages } from '../data';
+import { articles, pages, photo } from '../data';
 import { articlePath } from '../seo/schema.mjs';
 
 const Block = ({ block }) => {
@@ -57,7 +57,7 @@ const Article = () => {
           <span className="eyebrow">Knowledge · 保養知識</span>
           <h1 className="article__title">{article.title}</h1>
           <p className="article__lead">{article.excerpt}</p>
-          <img className="article__cover" src={asset(article.image)} alt="" />
+          <img className="article__cover" src={photo(article.image)} alt="" />
           <div className="prose">
             {article.body.map((block, i) => (
               <Block key={i} block={block} />

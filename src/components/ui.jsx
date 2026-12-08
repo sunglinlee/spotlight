@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { asset, mainStore, site } from '../data';
-import { fullAddress, lineUrl, workPath, workTitle } from '../seo/schema.mjs';
+import { mainStore, photo, site } from '../data';
+import { fullAddress, hoursSummary, lineUrl, workPath, workTitle } from '../seo/schema.mjs';
 
 /* ---------- Icons ---------- */
 export const ArrowIcon = ({ className = 'arrow' }) => (
@@ -73,7 +73,7 @@ export const SectionHead = ({ en, zh, title, lead, watermark, center = false, ch
 /* ---------- 頁面 Hero ---------- */
 export const PageHero = ({ crumbs, en, zh, title, lead, image, watermark, actions, highlights, note }) => (
   <header className="page-hero">
-    {image && <img className="page-hero__bg" src={asset(image)} alt="" />}
+    {image && <img className="page-hero__bg" src={photo(image)} alt="" />}
     <div className="container page-hero__inner">
       {watermark && (
         <span className="watermark" aria-hidden="true">
@@ -163,7 +163,7 @@ export const FaqSection = ({ items, title = '常見問題', lead, more = true })
 /* ---------- CTA ---------- */
 export const CtaBand = ({ title = '還在比較方案？LINE 聊聊就好', lead, image = '/image/home_3.jpg' }) => (
   <section className="cta-band">
-    <img className="cta-band__bg" src={asset(image)} alt="" loading="lazy" />
+    <img className="cta-band__bg" src={photo(image)} alt="" loading="lazy" />
     <div className="cta-band__inner">
       <span className="eyebrow">Reservation · 預約諮詢</span>
       <h2>{title}</h2>
@@ -174,7 +174,7 @@ export const CtaBand = ({ title = '還在比較方案？LINE 聊聊就好', lead
       </div>
       <p className="cta-band__meta">
         SpotLight {mainStore.name}｜{fullAddress(mainStore)}
-        {mainStore.hours ? `｜${mainStore.hours}` : ''}
+        {hoursSummary(mainStore) ? `｜${hoursSummary(mainStore)}` : ''}
       </p>
     </div>
   </section>
@@ -206,7 +206,7 @@ export const MoreLinks = ({ items }) => (
 export const WorkCard = ({ work }) => (
   <Link className="work-card" to={workPath(work)}>
     <div className="work-card__media">
-      <img src={asset(work.photos[0].src)} alt={work.photos[0].alt} loading="lazy" />
+      <img src={photo(work.photos[0].src)} alt={work.photos[0].alt} loading="lazy" />
     </div>
     <div className="work-card__body">
       <div className="work-card__tags">

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import HeroCarousel from '../components/HeroCarousel';
 import { ArrowIcon, CtaBand, FaqSection, SectionHead, WorkCard } from '../components/ui';
-import { asset, faq, formatPrice, services, site, works } from '../data';
+import { asset, faq, photo, formatPrice, services, site, works } from '../data';
 import { faqByTag } from '../seo/schema.mjs';
 
 const { coating, maintenance, interior, polish } = services;
@@ -118,7 +118,7 @@ const Home = () => (
           {SERVICES.map((s) => (
             <Link key={s.title} className="plan-card" to={s.to}>
               <div className="plan-card__media">
-                <img src={asset(s.image)} alt="" loading="lazy" />
+                <img src={photo(s.image)} alt="" loading="lazy" />
               </div>
               <div className="plan-card__body">
                 <span className="plan-card__tag">{s.en}</span>
@@ -176,7 +176,7 @@ const Home = () => (
       <div className="container">
         <div className="why">
           <div className="why__media">
-            <img src={asset('/image/home_2.jpg')} alt="SpotLight 技師施工細節" loading="lazy" />
+            <img src={photo('/image/home_2.jpg')} alt="SpotLight 技師施工細節" loading="lazy" />
           </div>
           <div>
             <SectionHead en="Why SpotLight" zh="品牌理念" title="平價的消費，專業的施工品質" watermark="Why">

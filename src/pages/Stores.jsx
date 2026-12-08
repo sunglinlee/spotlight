@@ -1,8 +1,8 @@
 import React from 'react';
 import Seo from '../components/Seo';
 import { CtaBand, FaqSection, LineCta, PageHero, PhoneCta, SectionHead } from '../components/ui';
-import { asset, faq, mainStore as store } from '../data';
-import { fullAddress, pageFaq } from '../seo/schema.mjs';
+import { faq, mainStore as store, photo } from '../data';
+import { fullAddress, openingRows, pageFaq } from '../seo/schema.mjs';
 
 const HOURS_FALLBACK = '營業時間請來電或 LINE 洽詢';
 
@@ -37,7 +37,7 @@ const Stores = () => {
           <div className="store">
             <div className="store__photos">
               {store.photos.map((p) => (
-                <img key={p.src} src={asset(p.src)} alt={p.alt} loading="lazy" />
+                <img key={p.src} src={photo(p.src)} alt={p.alt} loading="lazy" />
               ))}
             </div>
             <div className="store__info">
@@ -64,17 +64,17 @@ const Stores = () => {
                 <div>
                   <dt>營業時間</dt>
                   <dd>
-                    {store.openingHours.length > 0 ? (
+                    {openingRows(store).length > 0 ? (
                       <ul className="hours">
-                        {store.openingHours.map((h) => (
-                          <li key={h.days}>
-                            <span>{h.days}</span>
+                        {openingRows(store).map((h) => (
+                          <li key={h.label}>
+                            <span>{h.label}</span>
                             <span>{h.time}</span>
                           </li>
                         ))}
                       </ul>
                     ) : (
-                      store.hours || HOURS_FALLBACK
+                      HOURS_FALLBACK
                     )}
                   </dd>
                 </div>

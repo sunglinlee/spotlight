@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import Seo from '../components/Seo';
 import { ArrowIcon, CtaBand, LineCta, SectionHead, WorkCard } from '../components/ui';
-import { asset, stores, works } from '../data';
+import { photo, stores, works } from '../data';
 import { workPath, workTitle } from '../seo/schema.mjs';
 
 const SERVICE_LINKS = {
@@ -20,7 +20,7 @@ const WorkDetail = () => {
 
   const store = stores.find((s) => s.slug === work.store);
   const name = workTitle(work);
-  const photo = work.photos[Math.min(active, work.photos.length - 1)];
+  const current = work.photos[Math.min(active, work.photos.length - 1)];
   const others = works.filter((w) => w.slug !== work.slug).slice(0, 3);
 
   return (
@@ -43,7 +43,7 @@ const WorkDetail = () => {
           <div className="work-detail__grid">
             <div className="gallery">
               <figure className="gallery__main">
-                <img src={asset(photo.src)} alt={photo.alt} />
+                <img src={photo(current.src)} alt={current.alt} />
               </figure>
               {work.photos.length > 1 && (
                 <div className="gallery__thumbs">
@@ -56,7 +56,7 @@ const WorkDetail = () => {
                       aria-pressed={i === active}
                       onClick={() => setActive(i)}
                     >
-                      <img src={asset(p.src)} alt="" loading="lazy" />
+                      <img src={photo(p.src)} alt="" loading="lazy" />
                     </button>
                   ))}
                 </div>

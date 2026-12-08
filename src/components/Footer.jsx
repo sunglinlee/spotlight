@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { mainStore, site, stores } from '../data';
-import { fullAddress, lineUrl } from '../seo/schema.mjs';
+import { fullAddress, hoursSummary, lineUrl } from '../seo/schema.mjs';
 import { InstagramIcon, LineIcon } from './ui';
 
 const Footer = () => (
@@ -52,7 +52,7 @@ const Footer = () => (
             <p>{fullAddress(store)}</p>
             <p>
               <a href={`tel:${store.phone}`}>{store.phone}</a>
-              {store.hours ? `・${store.hours}` : ''}
+              {hoursSummary(store) ? `・${hoursSummary(store)}` : ''}
             </p>
             <p>
               LINE{' '}

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import { ArrowIcon, CtaBand, PageHero } from '../components/ui';
-import { articles, asset } from '../data';
+import { articles, photo } from '../data';
 import { articlePath } from '../seo/schema.mjs';
 
 const Knowledge = () => (
@@ -24,7 +24,7 @@ const Knowledge = () => (
           {articles.map((a) => (
             <Link key={a.slug} className="plan-card" to={articlePath(a)}>
               <div className="plan-card__media">
-                <img src={asset(a.image)} alt="" loading="lazy" />
+                <img src={photo(a.image)} alt="" loading="lazy" />
               </div>
               <div className="plan-card__body">
                 <span className="plan-card__tag">Knowledge</span>

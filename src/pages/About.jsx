@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import { ArrowIcon, CtaBand, PageHero, SectionHead } from '../components/ui';
-import { asset, site } from '../data';
+import { photo, site } from '../data';
 
 const STATS = [
   { num: site.foundingYear, label: '成立年份' },
@@ -35,7 +35,7 @@ const About = () => (
         </ul>
         <div className="why">
           <div className="why__media">
-            <img src={asset('/image/home_2.jpg')} alt="SpotLight 施工細節" loading="lazy" />
+            <img src={photo('/image/home_2.jpg')} alt="SpotLight 施工細節" loading="lazy" />
           </div>
           <div className="prose">
             <SectionHead en="Story" zh="品牌故事" title="平價的消費，專業的施工品質" watermark="Story" />

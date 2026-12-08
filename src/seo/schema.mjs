@@ -21,6 +21,35 @@ export const workPath = (work) => `/works/${work.slug}`;
 export const articlePath = (article) => `/knowledge/${article.slug}`;
 export const workTitle = (work) => `${work.brand} ${work.model}`;
 
+// 營業時間：stores.json 的 openingHours 格式
+// [{ "days": ["Monday", "Tuesday"], "opens": "10:00", "closes": "20:00" }]
+const DAY_ZH = {
+  Monday: '一',
+  Tuesday: '二',
+  Wednesday: '三',
+  Thursday: '四',
+  Friday: '五',
+  Saturday: '六',
+  Sunday: '日',
+};
+const DAY_ORDER = Object.keys(DAY_ZH);
+
+const dayLabel = (days) => {
+  const idx = days.map((d) => DAY_ORDER.indexOf(d)).sort((a, b) => a - b);
+  const consecutive = idx.every((v, i) => i === 0 || v === idx[i - 1] + 1);
+  if (idx.length > 2 && consecutive) return `週${DAY_ZH[DAY_ORDER[idx[0]]]}至週${DAY_ZH[DAY_ORDER[idx[idx.length - 1]]]}`;
+  return `週${idx.map((i) => DAY_ZH[DAY_ORDER[i]]).join('、')}`;
+};
+
+export const openingRows = (store) =>
+  (store.openingHours || []).map((h) => ({ label: dayLabel(h.days), time: `${h.opens}–${h.closes}` }));
+
+// 一行摘要（footer、CTA 用）；沒有資料回傳 null
+export const hoursSummary = (store) => {
+  const rows = openingRows(store);
+  return rows.length ? rows.map((r) => `${r.label} ${r.time}`).join('，') : null;
+};
+
 export const faqByTag = (faq, tag) => faq.filter((f) => f.tags.includes(tag));
 
 const HOME = { name: '首頁', path: '/' };
@@ -130,6 +159,8 @@ export const pageMeta = (data, path) => {
       description: page.description,
       canonical: absoluteUrl(site, path),
       noindex: Boolean(page.noindex),
+      // 頁面可在 pages.json 用 "image" 指定分享圖，沒有就用全站預設
+      image: `${site.url}${page.image || site.ogImage}`,
       jsonLd,
     };
   }

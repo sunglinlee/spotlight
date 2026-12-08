@@ -41,7 +41,9 @@ const headTags = (meta) =>
     `<meta data-rh="true" property="og:type" content="website"/>`,
     `<meta data-rh="true" property="og:url" content="${escapeHtml(meta.canonical)}"/>`,
     `<meta data-rh="true" property="og:locale" content="zh_TW"/>`,
+    `<meta data-rh="true" property="og:site_name" content="SpotLight 汽車鍍膜"/>`,
     ...(meta.image ? [`<meta data-rh="true" property="og:image" content="${escapeHtml(meta.image)}"/>`] : []),
+    `<meta data-rh="true" name="twitter:card" content="${meta.image ? 'summary_large_image' : 'summary'}"/>`,
     ...meta.jsonLd.map((ld) => `<script data-rh="true" type="application/ld+json">${safeJson(ld)}</script>`),
   ].join('');
 

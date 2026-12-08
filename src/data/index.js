@@ -15,4 +15,8 @@ export const mainStore = stores[0];
 // public/ 下的圖片路徑加上 PUBLIC_URL
 export const asset = (src) => `${process.env.PUBLIC_URL}${src}`;
 
+// 頁面上顯示的照片改用壓縮過的 WebP（public/image/*.webp，最長邊 1920px）。
+// 原始 JPG／PNG 保留給 og:image 與結構化資料使用。
+export const photo = (src) => asset(src.replace(/\.(jpe?g|png)$/i, '.webp'));
+
 export const formatPrice = (n) => `$${n.toLocaleString('en-US')}`;
